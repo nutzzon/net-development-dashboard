@@ -1,0 +1,16 @@
+logs
+*.log
+npm-debug.log*
+node_modules
+.DS_Store
+dist
+dist-ssr
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.local
